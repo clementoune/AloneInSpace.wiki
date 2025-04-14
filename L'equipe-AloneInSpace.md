@@ -54,10 +54,10 @@ Je joue aux jeux vidéos depuis très jeune. De plus, j'ai un attrait pour l'esp
 <details>
   <summary>En savoir plus sur Ilyes</summary>
   
-  * ** 🧑‍💻 Expérience Initiale :**
+  * **🧑‍💻 Expérience Initiale :**
 Avant ce projet, j'avais déjà de bonnes bases en programmation, mais je n'avais encore jamais travaillé avec le langage C#. J’ai donc dû apprendre en m’adaptant au fur et à mesure. C’était également ma première expérience avec Unity et le développement de jeux vidéo en général.
 
-  * ** 🪐 Intérêts/Autres Informations :**  
+  * **🪐 Intérêts/Autres Informations :**  
 Je suis passionné par l’astronomie et par tout ce qui touche à l’exploration spatiale. Le fait de travailler sur un jeu en réalité virtuelle se déroulant dans l’espace m’a donc particulièrement enthousiasmé. Cela m’a permis de lier mon intérêt pour les jeux vidéo et l’univers spatial dans un projet concret et immersif.
 
 
