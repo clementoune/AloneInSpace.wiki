@@ -1,0 +1,5 @@
+# AloneInSpace - Page de Couverture du Wiki
+
+Bienvenue sur le wiki du projet AloneInSpace ! Ce projet est une aventure en VR dans l'espace où nous explorons les défis et les joies de la programmation et de la création de jeux vidéo VR dans un contexte spatial. Vous trouverez ici des informations sur l'équipe, nos contributions, nos apprentissages et nos réflexions sur le déroulement du projet.
+
+## Bonne Lecture !
