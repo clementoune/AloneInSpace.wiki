@@ -3,5 +3,5 @@
   <br>
   Équipe : Alexis, Inès, Ilyes, Clémentine
   <br>
-  <a href="https://github.com/votre-organisation/votre-repo">Lien vers le dépôt GitHub</a>
+  <a href="https://github.com/clementoune/AloneInSpace">Lien vers le dépôt GitHub</a>
 </p>
