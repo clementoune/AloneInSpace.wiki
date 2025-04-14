@@ -36,7 +36,7 @@ J'aime découvrir de nouvelle notion de programmation ici l'informatique spatial
 
 ---
 
-<h3 id="Cllementine">Clémentine</h3>
+<h3 id="clementine">Clémentine</h3>
 
 <details>
   <summary>En savoir plus sur Clémentine</summary>
@@ -47,7 +47,7 @@ J'aime découvrir de nouvelle notion de programmation ici l'informatique spatial
 </details>
 
 ---
-<h3 id="Ilyes">Ilyes</h3>
+<h3 id="ilyes">Ilyes</h3>
 
 <details>
   <summary>En savoir plus sur Ilyes</summary>
