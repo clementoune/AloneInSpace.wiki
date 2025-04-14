@@ -1,26 +1,23 @@
 ## Contributions
 
 ### Navigation rapide :
-<details>
-  <summary>Inès</summary>
-  <a href="#Inès">Voir les contributions d'Inès</a>
-</details>
-<details>
-  <summary>Alexis</summary>
-  <a href="#Alexis">Voir les contributions d'Alexis</a>
-</details>
+* [Inès](#Inès)
+* [Alexis](#Alexis)
 
 ---
 
 <h3 id="Inès">Inès</h3>
 
-* **🧠 Apprentissages :**
+<details>
+  <summary>En savoir plus sur les contributions de Inès</summary>
+  
+  * **🧠 Apprentissages :**
 
     * Je connaissais déjà la programmation en C# mais j'ai pu apprendre à m'en servir pour l'adapter à Unity.
     * J'ai appris intégralement à me servir de Unity et j'ai pu me servir de tous les outils à ma disposition.
     * J'ai pu élaborer un système de niveau entre chaque scène pour rendre le jeu de plus en plus compliqué et intéressant.
 
-* **👥 Contributions au Projet :**
+  * **👥 Contributions au Projet :**
 
     * J’ai réalisé intégralement plusieurs scènes importantes du jeu : debut , decollage et fin.
 
@@ -53,12 +50,16 @@
 
     * **Bonus :**
         * Intégration d’une soundbox permettant aux joueurs les plus curieux de changer la musique dans le jeu.
+</details>
 
 ---
 
 <h3 id="Alexis">Alexis</h3>
 
-* **📚 Apprentissages :**
+<details>
+  <summary>En savoir plus sur les contributions de Alexis</summary>
+  
+  * **📚 Apprentissages :**
 
     * Je connaissais déjà la programmation en C# mais j'ai du l'adapter à Unity.
     * J'ai compris comment les **scènes** fonctionnent ensemble et leurs utilités dans un jeu Unity.
@@ -66,7 +67,7 @@
     * J'ai découvert Unity et ses fonctionnalités plus en profondeur.
     * Améliorer l'immersion du joueur via les sons, les lumières et les effets.
 
-* **💡 Contributions au Projet :**
+  * **💡 Contributions au Projet :**
 
     * J'ai mis en place le système qui dit aux joueurs quelles **missions** ils doivent réaliser à chaque étape du jeu. Ce script est relié à tous les éléments qui sont importants pour chaque mission. Par exemple, une mission demande de trouver un fusible et de le replacer, le script va vérifier si le joueur a bien replacé le fusible dans le boîtier. Et ceci pour chaque mission, j'ai donc interagi avec les éléments de missions qu'Inès avait mis en place pour pouvoir récupérer leurs états.
     * Je me suis occupé de ranger tous les **dossiers** et les **fichiers** du projet pour que tout soit bien organisé, et j'ai aussi organisé les objets directement dans les différentes scènes du jeu.
@@ -81,3 +82,4 @@
     * **Jour 2 :**
         * Création du script pour la mission où l'utilisateur doit placer les fusibles dans la boîte quand l'utilisateur l'amène dedans. Ce script gère les effets spéciaux et les désactive quand l'utilisateur a placé tous les fusibles.
         * Création du script pour la mission où l'utilisateur doit "grab" le scotch et boucher les fuites de gaz. Ce script vérifie que l'utilisateur "grab" bien le scotch et pas un autre élément, et si c'est bien le scotch, cela rebouche la fuite et diminue la fumée présente.
+</details>
