@@ -79,14 +79,15 @@
 
 ---
 
-<h3 id="Inès">Clémentine</h3>
+<h3 id="clementine">Clémentine</h3>
 
 <details>
   <summary>En savoir plus sur les contributions de Clémentine</summary>
-  
-  * ** Apprentissages :**
 
   * ** Contributions au Projet :**
+Prévu : 
+* Création d'un HUD diégétique qui suit la main du joueur
+* Permettre au joueur de faire des sorties extra-véhiculaires dans l'espace
 </details>
 
 ---
