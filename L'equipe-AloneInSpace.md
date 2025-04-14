@@ -16,5 +16,10 @@ Mes études en informatique et en développement de jeux vidéo m’ont permis d
 
 ### Alexis
 
-* **Expérience Initiale :** Bon niveau de programmation et de logique, mais très peu de pratique dans la création de jeux vidéo et dans Unity. Je n'ai jamais utiliser blender auparavant.
-* **Intérêts/Autres Informations :** J'aime découvrir de nouvelle notion de programmation ici l'informatique spatiale.
+* **🧑‍💻 Expérience Initiale :** 
+
+Bon niveau de programmation et de logique, mais très peu de pratique dans la création de jeux vidéo et dans Unity. Je n'ai jamais utiliser blender auparavant.
+
+* **🎮 Intérêts/Autres Informations :** 
+
+J'aime découvrir de nouvelle notion de programmation ici l'informatique spatiale.
