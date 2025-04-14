@@ -10,7 +10,7 @@
 
 * **👥 Contributions au Projet :**
 
-J’ai réalisé intégralement plusieurs scènes importantes du jeu : debut , decollage et fin
+        J’ai réalisé intégralement plusieurs scènes importantes du jeu : debut , decollage et fin
 
        * Scène de début :
 Création d’un portail avec des effets de particules permettant au joueur de se téléporter vers la scène de décollage.
