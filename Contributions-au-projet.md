@@ -2,11 +2,22 @@
 
 ### Inés
 
-* **Apprentissages :** [Décrivez les compétences et connaissances acquises pendant le projet. Par exemple : "Apprentissage des bases de la programmation en C# pour Unity.", "Découverte du système de gestion de versions Git et de GitHub.", "Compréhension des principes de la conception de niveaux dans un environnement 3D."]
-* **Contributions au Projet :** [Listez les contributions spécifiques de ce membre. Par exemple : "Développement du système de mouvement du personnage principal.", "Création et intégration de plusieurs éléments de décor 3D.", "Participation à la conception de l'interface utilisateur."]
+* **Apprentissages :**
+    * J'ai appris les bases de la programmation en **C#** pour **Unity**.
+    * J'ai découvert comment fonctionne **Git** et **GitHub** pour travailler en équipe sur le code.
+    * J'ai compris comment organiser les différents **niveaux** d'un jeu en 3D.
+* **Contributions au Projet :**
+    * J'ai travaillé sur comment le **personnage principal** se déplace dans le jeu.
+    * J'ai créé et ajouté différents **objets** pour décorer les scènes en 3D.
+    * J'ai participé à imaginer comment les **menus** et les informations du jeu devraient être présentés (l'interface utilisateur).
 
 ### Alexis
 
-* **Apprentissages :** - Compréhension du système de scène dans Unity, 
--découverte de l'utilisation des assets de VR tels que XR Interaction Toolkit pour permettre a l'utilisateur d'interagir avec le jeux, gestion d’erreurs et des limites du joueur par exemple si l'utilisateur clique sur le casque au jour 1 sans avoir appuyer sur le bouton rouge pour activer ses missions,
-* **Contributions au Projet :** Implémentation du système de mission relié a chaque mission du jeux, organisation des dossiers et fichiers du projet mais aussi directement dans les scènes. 
+* **Apprentissages :**
+    * J'ai compris comment les **scènes** fonctionnent ensemble dans Unity.
+    * J'ai découvert comment utiliser des outils spéciaux pour la **réalité virtuelle** (VR), comme le **XR Interaction Toolkit**, pour que les joueurs puissent toucher et utiliser les objets dans le jeu.
+* **Contributions au Projet :**
+    * J'ai mis en place le système qui dit aux joueurs quelles **missions** ils doivent faire à chaque étape du jeu.
+    * Je me suis occupé de ranger tous les **dossiers** et les **fichiers** du projet pour que tout soit bien organisé, et j'ai aussi organisé les objets directement dans les différentes scènes du jeu.
+    * J'ai travaillé pour que le jeu ne fasse pas d'**erreurs** et pour que le joueur ne puisse pas faire des choses qui ne sont pas permises au mauvais moment (par exemple, cliquer sur le casque au premier jour avant d'avoir activé ses missions).
+    * J'ai créé les **missions** pour les jours 1 et 2 du jeu.
