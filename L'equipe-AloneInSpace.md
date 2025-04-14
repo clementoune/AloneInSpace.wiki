@@ -14,6 +14,7 @@ Je suis passionné par l’astronomie, ce qui m’a aidé à me projeter plus fa
 
 Mes études en informatique et en développement de jeux vidéo m’ont permis d’acquérir des bases solides en game design et une meilleure méthodologie de travail. J’ai su trouver un équilibre entre ma vision de joueur et celle de développeur : comprendre ce que je voulais offrir au joueur tout en gardant à l’esprit ce qui était réalisable à mon niveau.
 
+---
 ### Alexis
 
 * **🧑‍💻 Expérience Initiale :** 
@@ -23,3 +24,5 @@ Bon niveau de programmation et de logique, mais très peu de pratique dans la cr
 * **🎮 Intérêts/Autres Informations :** 
 
 J'aime découvrir de nouvelle notion de programmation ici l'informatique spatiale.
+
+---
