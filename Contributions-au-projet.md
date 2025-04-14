@@ -58,8 +58,8 @@ Intégration d’une soundbox permettant aux joueurs les plus curieux de changer
 * J'ai travaillé pour que le jeu ne fasse pas d'**erreurs** et pour que le joueur ne puisse pas faire des choses qui ne sont pas permises au mauvais moment (par exemple, cliquer sur le casque au premier jour avant d'avoir activé ses missions).
 * J'ai créé des **missions** pour les jours 1 et 2 du jeu.
     * Modifications des boutons d'interactions suite au retour d'utilisateurs qui indiquaient un manque de cohérence.
-* Jour 1 :
-    * Modification du script d'état du casque pour pouvoir le retirer de sa tête via le "grab" plutôt que par un bouton.
-* Jour 2 :
-    * Création du script pour la mission où l'utilisateur doit placer les fusibles dans la boîte quand l'utilisateur l'amène dedans. Ce script gère les effets spéciaux et les désactive quand l'utilisateur a placé tous les fusibles.
-    * Création du script pour la mission où l'utilisateur doit "grab" le scotch et boucher les fuites de gaz. Ce script vérifie que l'utilisateur "grab" bien le scotch et pas un autre élément, et si c'est bien le scotch, cela rebouche la fuite et diminue la fumée présente.
+    * Jour 1 :
+        * Modification du script d'état du casque pour pouvoir le retirer de sa tête via le "grab" plutôt que par un bouton.
+    * Jour 2 :
+        * Création du script pour la mission où l'utilisateur doit placer les fusibles dans la boîte quand l'utilisateur l'amène dedans. Ce script gère les effets spéciaux et les désactive quand l'utilisateur a placé tous les fusibles.
+        * Création du script pour la mission où l'utilisateur doit "grab" le scotch et boucher les fuites de gaz. Ce script vérifie que l'utilisateur "grab" bien le scotch et pas un autre élément, et si c'est bien le scotch, cela rebouche la fuite et diminue la fumée présente.
