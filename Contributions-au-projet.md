@@ -4,23 +4,23 @@
 
 * **🧠 Apprentissages :**
 
-* Je connaissais déjà la programmation en C# mais j'ai pu apprendre à m'en servir pour l'adapter à Unity. 
-* J'ai appris intégralement à me servir de Unity et j'ai pu me servir de tous les outils à ma disposition
-* J'ai pu élaborer un système de niveau entre chaque scène pour rendre le jeu de plus en plus compliqué et intéressant
+    * Je connaissais déjà la programmation en C# mais j'ai pu apprendre à m'en servir pour l'adapter à Unity. 
+    * J'ai appris intégralement à me servir de Unity et j'ai pu me servir de tous les outils à ma disposition
+    * J'ai pu élaborer un système de niveau entre chaque scène pour rendre le jeu de plus en plus compliqué et intéressant
 
 * **👥 Contributions au Projet :**
 
 J’ai réalisé intégralement plusieurs scènes importantes du jeu : debut , decollage et fin
 
-* Scène de début :
+    * Scène de début :
 Création d’un portail avec des effets de particules permettant au joueur de se téléporter vers la scène de décollage.
 
-* Scène de décollage :
+    * Scène de décollage :
 Mise en place du décor et de la fusée, ajout d’un effet de vignette pour fluidifier la transition, création d’effets sonores immersifs (décollage), déclenchement du lancement de la fusée après un compte à rebours, puis téléportation vers le Jour 1.
 
 * Jour 1 :
 Intégration de toutes les missions, décors, sons et voix-off avec dialogues visibles.
-Missions 1 et 2 : création d’un système de casque à saisir et reposer via un bouton.
+Missions 1 et 2 : création d’un système de casque à saisir et reposer via un bouton (disponible a la béta).
 Mission 3 : ajout d’un levier qui fait bouger le décor pour simuler l’avancée dans l’espace.
 Ajout d’un lit qui permet de passer à la scène Jour 2.
 
@@ -47,11 +47,19 @@ Intégration d’une soundbox permettant aux joueurs les plus curieux de changer
 ### Alexis
 
 * **Apprentissages :**
+    * Je connaissais déjà la programmation en C# mais j'ai du l'adapter à Unity. 
     * J'ai compris comment les **scènes** fonctionnent ensemble et leurs utilités dans un jeu Unity.
     * J'ai découvert comment utiliser des outils spéciaux pour la **réalité virtuelle** (VR), comme le **XR Interaction Toolkit**, pour que les joueurs puissent toucher et utiliser les objets dans le jeu.
     * J'ai découvert Unity et ses fonctionnalité plus en profondeur.
+    * Améliorer l'immersion du joueur via les son, les lumières et les effets.
 * **Contributions au Projet :**
-    * J'ai mis en place le système qui dit aux joueurs quelles **missions** ils doivent faire à chaque étape du jeu.
+    * J'ai mis en place le système qui dit aux joueurs quelles **missions** ils doivent réaliser à chaque étape du jeu. Ce script est relier a tout les élèments qui sont importants pour chaque mission. Par exemple, une mission demande de trouver un fusible et de le replacer, le script va vérifier si le joueur a bien replacer le fusible dans le boitier. Et ceci pour chaque missions j'ai donc interagis avec les éléments de missions qu'Inès avait mis en place pour pouvoir récupérer leurs états.
     * Je me suis occupé de ranger tous les **dossiers** et les **fichiers** du projet pour que tout soit bien organisé, et j'ai aussi organisé les objets directement dans les différentes scènes du jeu.
-    * J'ai travaillé pour que le jeu ne fasse pas d'**erreurs** et pour que le joueur ne puisse pas faire des choses qui ne sont pas permises au mauvais moment (par exemple, cliquer sur le casque au premier jour avant d'avoir activé ses missions).
-    * J'ai créé des **missions** pour les jours 1 et 2 du jeu.
+* J'ai travaillé pour que le jeu ne fasse pas d'**erreurs** et pour que le joueur ne puisse pas faire des choses qui ne sont pas permises au mauvais moment (par exemple, cliquer sur le casque au premier jour avant d'avoir activé ses missions).
+* J'ai créé des **missions** pour les jours 1 et 2 du jeu.
+    * Modifications des boutons d'interactions suite au retour d'utilisateurs qui indiquaient un manque de cohérence.
+* Jour 1 :
+    * Modification du script d'état du casque pour pouvoir le retirer de sa tête via le "grab" plutôt que par un bouton.
+* Jour 2 :
+    * Création du script pour la mission où l'utilisateur doit placer les fusibles dans la boîte quand l'utilisateur l'amène dedans. Ce script gère les effets spéciaux et les désactive quand l'utilisateur a placé tous les fusibles.
+    * Création du script pour la mission où l'utilisateur doit "grab" le scotch et boucher les fuites de gaz. Ce script vérifie que l'utilisateur "grab" bien le scotch et pas un autre élément, et si c'est bien le scotch, cela rebouche la fuite et diminue la fumée présente.
