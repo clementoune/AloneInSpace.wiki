@@ -2,7 +2,7 @@
 
 ### Inés
 
-* **Apprentissages :**
+* **🧠 Apprentissages :**
 
 * Je connaissais déjà la programmation en C# mais j'ai pu apprendre à m'en servir pour l'adapter à Unity. 
 * J'ai appris intégralement à me servir de Unity et j'ai pu me servir de tous les outils à ma disposition
