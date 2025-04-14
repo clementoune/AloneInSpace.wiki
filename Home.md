@@ -6,8 +6,8 @@ Bienvenue sur le wiki du projet AloneInSpace ! Ce projet est une aventure en VR 
 <details>
   <summary><strong>L'équipe</strong></summary>
   <ul>
-    <li><a href="#">Inès</a></li>
-    <li><a href="#">Alexis</a></li>
+    <li><a href="/L'equipe-AloneInSpace#in%C3%A8s">Inès</a></li>
+    <li><a href="/L'equipe-AloneInSpace#alexis">Alexis</a></li>
   </ul>
 </details>
 
