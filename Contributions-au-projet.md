@@ -14,8 +14,9 @@
 ### Alexis
 
 * **Apprentissages :**
-    * J'ai compris comment les **scènes** fonctionnent ensemble dans Unity.
+    * J'ai compris comment les **scènes** fonctionnent ensemble et leurs utilités dans un jeu Unity.
     * J'ai découvert comment utiliser des outils spéciaux pour la **réalité virtuelle** (VR), comme le **XR Interaction Toolkit**, pour que les joueurs puissent toucher et utiliser les objets dans le jeu.
+    * J'ai découvert Unity et ses fonctionnalité plus en profondeur.
 * **Contributions au Projet :**
     * J'ai mis en place le système qui dit aux joueurs quelles **missions** ils doivent faire à chaque étape du jeu.
     * Je me suis occupé de ranger tous les **dossiers** et les **fichiers** du projet pour que tout soit bien organisé, et j'ai aussi organisé les objets directement dans les différentes scènes du jeu.
