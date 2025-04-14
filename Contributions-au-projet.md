@@ -1,7 +1,6 @@
 ## Contributions
 
-###Navigation rapide :
-
+### Navigation rapide : [Inès](#Inès)  [Alexis](#Alexis)
 
 ### Inés
 
