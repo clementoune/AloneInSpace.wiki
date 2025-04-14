@@ -41,9 +41,11 @@ J'aime découvrir de nouvelle notion de programmation. Dans ce projet j'ai donc 
 <details>
   <summary>En savoir plus sur Clémentine</summary>
   
-  * ** Apprentissages :**
+  * **🧑‍💻 Expérience initiale:**
+J'avais déjà eu l'occasion de créer des jeux avec Unity à plusieurs reprises, mais uniquement en 2D. Faire de la 3D et même de la VR est donc tout nouveau pour moi. De manière générale, je ne suis pas très familiarisée avec la VR puisqu'avant ce cours, je n'avais pu tester un jeu VR qu'à une seule reprise.
 
-  * ** Contributions au Projet :**
+  * **🎮 Intérêts/Autres Informations :**
+Je joue aux jeux vidéos depuis très jeune. De plus, j'ai un attrait pour l'espace et l'astronomie.
 </details>
 
 ---
