@@ -31,7 +31,7 @@ Bon niveau de programmation et de logique, mais très peu de pratique dans la cr
 
 * **🎮 Intérêts/Autres Informations :** 
 
-J'aime découvrir de nouvelle notion de programmation ici l'informatique spatiale.
+J'aime découvrir de nouvelle notion de programmation. Dans ce projet j'ai donc découvert un nouvelle univers **l'informatique spatiale**.
 </details>
 
 ---
