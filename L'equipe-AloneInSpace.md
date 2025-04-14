@@ -20,7 +20,7 @@ Mes études en informatique et en développement de jeux vidéo m’ont permis d
 
 ---
 
-<h3 id="Alexis">alexis</h3>
+<h3 id="alexis">Alexis</h3>
 
 <details>
   <summary>En savoir plus sur Alexis</summary>
