@@ -12,10 +12,10 @@
 
 J’ai réalisé intégralement plusieurs scènes importantes du jeu : debut , decollage et fin
 
-    * Scène de début :
+   * Scène de début :
 Création d’un portail avec des effets de particules permettant au joueur de se téléporter vers la scène de décollage.
 
-    * Scène de décollage :
+   * Scène de décollage :
 Mise en place du décor et de la fusée, ajout d’un effet de vignette pour fluidifier la transition, création d’effets sonores immersifs (décollage), déclenchement du lancement de la fusée après un compte à rebours, puis téléportation vers le Jour 1.
 
 * Jour 1 :
