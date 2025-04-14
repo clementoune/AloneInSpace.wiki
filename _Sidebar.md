@@ -3,7 +3,7 @@
 **Navigation**
 
 * [Page de Couverture](Home)
-* [L'Équipe](#l-équipe-aloneinspace)
+* [L'Équipe](#L'equipe-AloneInSpace)
 * [Contributions](#contributions)
 * [Autocritiques](#autocritiques)
 * [Instructions pour lancer le jeu](#aloneinspace---instructions-pour-lancer-le-jeu-sur-votre-casque-vr)
