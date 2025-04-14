@@ -2,8 +2,17 @@
 
 ### Inès
 
-* **Expérience Initiale :** [Décrivez ici l'expérience initiale de ce membre qui est pertinente pour l'informatique spatiale ou le projet. Par exemple : "Débutant en programmation, mais passionné par l'univers spatial et l'apprentissage de nouvelles technologies.", "Quelques bases en programmation Python et intérêt pour la conception de jeux.", "Familiarité avec Unity pour des projets personnels.", "Notions de base en modélisation 3D avec Blender."]
-* **Intérêts/Autres Informations :** [Mentionnez tout autre intérêt ou information pertinente. Par exemple : "Grand intérêt pour l'astrophysique et les missions spatiales.", "Apprentissage autodidacte de la création de textures.", "Bonnes compétences en communication et en travail d'équipe."]
+* **🧑‍🚀 Expérience Initiale :** 
+
+Avant ce projet, j'avais déjà quelques bases en programmation, notamment en C#, ce qui m’a facilité la prise en main de Unity. J’ai découvert Unity plus en profondeur à travers ce projet en réalité virtuelle (VR), et j’ai également exploré la modélisation 3D avec Blender. C’était la première fois que je me plongeais autant dans ces outils, et j’ai adoré cette expérience.
+
+J’ai eu l’occasion de tester de nombreuses fonctionnalités sur Unity, en particulier le XR Interaction Toolkit, que j’ai utilisé pour adapter les composants XR Origin à notre jeu. Grâce à ma curiosité et à mon envie d’apprendre, j’ai beaucoup expérimenté pour enrichir l’interaction du joueur avec l’environnement. J’ai également intégré des modèles 3D trouvés en ligne, que j’ai su modifier et adapter avec Blender afin de leur donner un style personnalisé, cohérent avec notre jeu.
+
+* **🌌 Intérêts/Autres Informations :** 
+
+Je suis passionné par l’astronomie, ce qui m’a aidé à me projeter plus facilement dans l’univers du jeu et à imaginer des éléments immersifs liés à l’espace. Ma passion pour l’informatique et les jeux vidéo m’a donné la motivation de m’investir pleinement dans le projet.
+
+Mes études en informatique et en développement de jeux vidéo m’ont permis d’acquérir des bases solides en game design et une meilleure méthodologie de travail. J’ai su trouver un équilibre entre ma vision de joueur et celle de développeur : comprendre ce que je voulais offrir au joueur tout en gardant à l’esprit ce qui était réalisable à mon niveau.
 
 ### Alexis
 
