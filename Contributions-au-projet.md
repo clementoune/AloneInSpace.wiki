@@ -1,6 +1,5 @@
 ## Contributions
 ---
-
 <h3 id="Inès">Inès</h3>
 
 <details>
@@ -77,4 +76,25 @@
         * **Jour 2 :**
             * Création du script pour la mission où l'utilisateur doit placer les fusibles dans la boîte quand l'utilisateur l'amène dedans. Ce script gère les effets spéciaux et les désactive quand l'utilisateur a placé tous les fusibles.
             * Création du script pour la mission où l'utilisateur doit "grab" le scotch et boucher les fuites de gaz. Ce script vérifie que l'utilisateur "grab" bien le scotch et pas un autre élément, et si c'est bien le scotch, cela rebouche la fuite et diminue la fumée présente.
+</details>
+---
+<h3 id="Inès">Clémentine</h3>
+
+<details>
+  <summary>En savoir plus sur les contributions de Clémentine</summary>
+  
+  * ** Apprentissages :**
+
+  * ** Contributions au Projet :**
+</details>
+
+---
+<h3 id="Inès">Ilyes</h3>
+
+<details>
+  <summary>En savoir plus sur les contributions de Ilyes</summary>
+  
+  * ** Apprentissages :**
+
+  * ** Contributions au Projet :**
 </details>
