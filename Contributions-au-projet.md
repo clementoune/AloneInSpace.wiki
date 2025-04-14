@@ -58,10 +58,10 @@
 
     * J'ai mis en place le système qui dit aux joueurs quelles **missions** ils doivent réaliser à chaque étape du jeu. Ce script est relier a tout les élèments qui sont importants pour chaque mission. Par exemple, une mission demande de trouver un fusible et de le replacer, le script va vérifier si le joueur a bien replacer le fusible dans le boitier. Et ceci pour chaque missions j'ai donc interagis avec les éléments de missions qu'Inès avait mis en place pour pouvoir récupérer leurs états.
     * Je me suis occupé de ranger tous les **dossiers** et les **fichiers** du projet pour que tout soit bien organisé, et j'ai aussi organisé les objets directement dans les différentes scènes du jeu.
-* J'ai travaillé pour que le jeu ne fasse pas d'**erreurs** et pour que le joueur ne puisse pas faire des choses qui ne sont pas permises au mauvais moment (par exemple, cliquer sur le casque au premier jour avant d'avoir activé ses missions).
+    * J'ai travaillé pour que le jeu ne fasse pas d'**erreurs** et pour que le joueur ne puisse pas faire des choses qui ne sont pas permises au mauvais moment (par exemple, cliquer sur le casque au premier jour avant d'avoir activé ses missions).
 
-* J'ai créé des **missions** pour les jours 1 et 2 du jeu.
-    * Modifications des boutons d'interactions suite au retour d'utilisateurs qui indiquaient un manque de cohérence.
+    * J'ai créé des **missions** pour les jours 1 et 2 du jeu.
+        * Modifications des boutons d'interactions suite au retour d'utilisateurs qui indiquaient un manque de cohérence.
 
     * **Jour 1 :**
         * Modification du script d'état du casque pour pouvoir le retirer de sa tête via le "grab" plutôt que par un bouton.
