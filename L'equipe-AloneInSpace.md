@@ -35,3 +35,24 @@ J'aime découvrir de nouvelle notion de programmation ici l'informatique spatial
 </details>
 
 ---
+
+<h3 id="Cllementine">Clémentine</h3>
+
+<details>
+  <summary>En savoir plus sur Clémentine</summary>
+  
+  * ** Apprentissages :**
+
+  * ** Contributions au Projet :**
+</details>
+
+---
+<h3 id="Ilyes">Ilyes</h3>
+
+<details>
+  <summary>En savoir plus sur Ilyes</summary>
+  
+  * ** Apprentissages :**
+
+  * ** Contributions au Projet :**
+</details>
