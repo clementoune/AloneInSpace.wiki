@@ -8,6 +8,8 @@ Bienvenue sur le wiki du projet AloneInSpace ! Ce projet est une aventure en VR 
   <ul>
     <li><a href="https://github.com/clementoune/AloneInSpace/wiki/L'equipe-AloneInSpace#in%C3%A8s">Inès</a></li>
     <li><a href="https://github.com/clementoune/AloneInSpace/wiki/L'equipe-AloneInSpace#alexis">Alexis</a></li>
+    <li><a href="https://github.com/clementoune/AloneInSpace/wiki/L'equipe-AloneInSpace#clementine">Clémentine</a></li>
+    <li><a href="https://github.com/clementoune/AloneInSpace/wiki/L'equipe-AloneInSpace#ilyes">Ilyes</a></li>
   </ul>
 </details>
 
