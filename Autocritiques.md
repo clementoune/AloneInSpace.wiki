@@ -1,17 +1,25 @@
-## Autocritiques de Groupe
+# Autocritiques de Groupe
 
-En tant qu'équipe AloneInSpace, nous avons appris beaucoup grâce a ce projet. Voici quelques réflexions sur notre approche :
+En tant qu'équipe *AloneInSpace*, nous avons beaucoup appris grâce à ce projet. Voici quelques réflexions sur notre approche :
 
-**Ce que nous pensons avoir bien réussi :**
+## ✅ Ce que nous pensons avoir bien réussi
 
-* **Entraide :** Nous avons généralement bien collaboré pour résoudre les problèmes techniques et nous nous sommes entraidés lorsque quelqu'un était bloqué.
-* **Partage d'idées :** Nous avons eu de bonnes discussions pour imaginer le jeu et trouver des solutions créatives.
-* **Motivation :** Notre envie de mener le projet à bien et de créer quelque chose d'amusant a été forte.
+- **Prise en main de l’environnement :**  
+  Au final, chaque membre du groupe a réussi à bien prendre en main Unity, même dans un contexte d’application VR, ce qui n’était pas évident au départ.
 
-**Ce que nous pourrions faire différemment la prochaine fois :**
+## 🔁 Ce que nous pourrions faire différemment la prochaine fois
 
-* **Planification initiale :** Si nous refaisions le projet, nous pourrions passer plus de temps à planifier les étapes au début. Cela nous aiderait à mieux organiser notre travail et à savoir où nous allons.
-* **Suivi des tâches :** Nous pourrions utiliser un outil simple pour mieux suivre qui fait quoi et comment avance chaque partie du projet.
-* **Communication régulière :** Même si notre communication était correcte, mettre en place des moments réguliers pour faire le point ensemble pourrait nous aider à anticiper les problèmes et à nous assurer que tout le monde est sur la même longueur d'onde.
-* **Tests réguliers :** Tester le jeu plus souvent pendant le développement nous aurait peut-être permis de repérer certains problèmes plus tôt.
+- **Planification initiale :**  
+  Si c’était à refaire, nous prendrions plus de temps au début pour planifier les étapes du projet. Notre organisation était assez désordonnée, chacun avançait un peu de son côté, parfois en créant des missions sans prévenir les autres, ce qui a entraîné des doublons ou un manque de cohérence.
 
+- **Répartition des tâches :**  
+  Une meilleure répartition des rôles et des responsabilités dès le départ permettrait à chacun de savoir précisément quoi faire, et d’avancer plus efficacement en parallèle.
+
+- **Communication régulière :**  
+  La communication a été un point faible du projet. La prochaine fois, nous mettrons en place des réunions ou points réguliers pour faire le suivi de l’avancement et s’assurer que tout le monde est aligné.
+
+- **Meilleure connaissance des outils :**  
+  Nous avons découvert certaines fonctionnalités utiles (comme les tableaux de projet GitHub) un peu trop tard. Une meilleure maîtrise des outils dès le début nous aurait permis d’être plus efficaces et mieux organisés.
+
+- **Tests réguliers :**  
+  Tester plus fréquemment pendant le développement nous aurait permis d’identifier plus tôt certains bugs ou incohérences dans les mécaniques de jeu.
