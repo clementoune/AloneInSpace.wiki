@@ -6,6 +6,8 @@ En tant qu'équipe *AloneInSpace*, nous avons beaucoup appris grâce à ce proje
 
 - **Prise en main de l’environnement :**  
   Au final, chaque membre du groupe a réussi à bien prendre en main Unity, même dans un contexte d’application VR, ce qui n’était pas évident au départ.
+- **Préparation avant chaque rendu important :**
+  Avant chaque rendu et/ou présentation chacun avait une tache définit pour le préparer.
 
 ## 🔁 Ce que nous pourrions faire différemment la prochaine fois
 
@@ -20,6 +22,3 @@ En tant qu'équipe *AloneInSpace*, nous avons beaucoup appris grâce à ce proje
 
 - **Meilleure connaissance des outils :**  
   Nous avons découvert certaines fonctionnalités utiles (comme les tableaux de projet GitHub) un peu trop tard. Une meilleure maîtrise des outils dès le début nous aurait permis d’être plus efficaces et mieux organisés.
-
-- **Tests réguliers :**  
-  Tester plus fréquemment pendant le développement nous aurait permis d’identifier plus tôt certains bugs ou incohérences dans les mécaniques de jeu.
