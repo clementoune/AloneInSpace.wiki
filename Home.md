@@ -22,6 +22,6 @@ Bienvenue sur le wiki du projet AloneInSpace ! Ce projet est une aventure en VR 
 <details>
   <summary><strong>Autocritiques</strong></summary>
   <ul>
-    <li><a href="#">Lien vers le bilan d'autocritiques</a></li>
+    <li><a href="https://github.com/clementoune/AloneInSpace/wiki/autocritiques">Lien vers le bilan d'autocritiques</a></li>
   </ul>
 </details>
