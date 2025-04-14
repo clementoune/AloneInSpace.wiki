@@ -1,6 +1,9 @@
 ## L'Équipe AloneInSpace
 
-### Inès
+<h3 id="Inès">Inès</h3>
+
+<details>
+  <summary>En savoir plus sur Inès</summary>
 
 * **🧑‍🚀 Expérience Initiale :** 
 
@@ -13,9 +16,14 @@ J’ai eu l’occasion de tester de nombreuses fonctionnalités sur Unity, en pa
 Je suis passionné par l’astronomie, ce qui m’a aidé à me projeter plus facilement dans l’univers du jeu et à imaginer des éléments immersifs liés à l’espace. Ma passion pour l’informatique et les jeux vidéo m’a donné la motivation de m’investir pleinement dans le projet.
 
 Mes études en informatique et en développement de jeux vidéo m’ont permis d’acquérir des bases solides en game design et une meilleure méthodologie de travail. J’ai su trouver un équilibre entre ma vision de joueur et celle de développeur : comprendre ce que je voulais offrir au joueur tout en gardant à l’esprit ce qui était réalisable à mon niveau.
+</details>
 
 ---
-### Alexis
+
+<h3 id="Alexis">alexis</h3>
+
+<details>
+  <summary>En savoir plus sur Alexis</summary>
 
 * **🧑‍💻 Expérience Initiale :** 
 
@@ -24,5 +32,6 @@ Bon niveau de programmation et de logique, mais très peu de pratique dans la cr
 * **🎮 Intérêts/Autres Informations :** 
 
 J'aime découvrir de nouvelle notion de programmation ici l'informatique spatiale.
+</details>
 
 ---
