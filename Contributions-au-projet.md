@@ -1,9 +1,4 @@
 ## Contributions
-
-### Navigation rapide :
-* [Inès](#Inès)
-* [Alexis](#Alexis)
-
 ---
 
 <h3 id="Inès">Inès</h3>
