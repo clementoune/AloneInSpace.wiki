@@ -21,4 +21,4 @@
     * J'ai mis en place le système qui dit aux joueurs quelles **missions** ils doivent faire à chaque étape du jeu.
     * Je me suis occupé de ranger tous les **dossiers** et les **fichiers** du projet pour que tout soit bien organisé, et j'ai aussi organisé les objets directement dans les différentes scènes du jeu.
     * J'ai travaillé pour que le jeu ne fasse pas d'**erreurs** et pour que le joueur ne puisse pas faire des choses qui ne sont pas permises au mauvais moment (par exemple, cliquer sur le casque au premier jour avant d'avoir activé ses missions).
-    * J'ai créé les **missions** pour les jours 1 et 2 du jeu.
+    * J'ai créé des **missions** pour les jours 1 et 2 du jeu.
