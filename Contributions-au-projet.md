@@ -1,18 +1,28 @@
 ## Contributions
 
-### Navigation rapide : [Inès](#Inès)  [Alexis](#Alexis)
+### Navigation rapide :
+<details>
+  <summary>Inès</summary>
+  <a href="#Inès">Voir les contributions d'Inès</a>
+</details>
+<details>
+  <summary>Alexis</summary>
+  <a href="#Alexis">Voir les contributions d'Alexis</a>
+</details>
 
-### Inés
+---
+
+<h3 id="Inès">Inès</h3>
 
 * **🧠 Apprentissages :**
 
-    * Je connaissais déjà la programmation en C# mais j'ai pu apprendre à m'en servir pour l'adapter à Unity. 
-    * J'ai appris intégralement à me servir de Unity et j'ai pu me servir de tous les outils à ma disposition
-    * J'ai pu élaborer un système de niveau entre chaque scène pour rendre le jeu de plus en plus compliqué et intéressant
+    * Je connaissais déjà la programmation en C# mais j'ai pu apprendre à m'en servir pour l'adapter à Unity.
+    * J'ai appris intégralement à me servir de Unity et j'ai pu me servir de tous les outils à ma disposition.
+    * J'ai pu élaborer un système de niveau entre chaque scène pour rendre le jeu de plus en plus compliqué et intéressant.
 
 * **👥 Contributions au Projet :**
 
-    * J’ai réalisé intégralement plusieurs scènes importantes du jeu : debut , decollage et fin
+    * J’ai réalisé intégralement plusieurs scènes importantes du jeu : debut , decollage et fin.
 
     * **Scène de début :**
         * Création d’un portail avec des effets de particules permettant au joueur de se téléporter vers la scène de décollage.
@@ -46,19 +56,19 @@
 
 ---
 
-### Alexis
+<h3 id="Alexis">Alexis</h3>
 
 * **📚 Apprentissages :**
 
-    * Je connaissais déjà la programmation en C# mais j'ai du l'adapter à Unity. 
+    * Je connaissais déjà la programmation en C# mais j'ai du l'adapter à Unity.
     * J'ai compris comment les **scènes** fonctionnent ensemble et leurs utilités dans un jeu Unity.
     * J'ai découvert comment utiliser des outils spéciaux pour la **réalité virtuelle** (VR), comme le **XR Interaction Toolkit**, pour que les joueurs puissent toucher et utiliser les objets dans le jeu.
-    * J'ai découvert Unity et ses fonctionnalité plus en profondeur.
-    * Améliorer l'immersion du joueur via les son, les lumières et les effets.
+    * J'ai découvert Unity et ses fonctionnalités plus en profondeur.
+    * Améliorer l'immersion du joueur via les sons, les lumières et les effets.
 
 * **💡 Contributions au Projet :**
 
-    * J'ai mis en place le système qui dit aux joueurs quelles **missions** ils doivent réaliser à chaque étape du jeu. Ce script est relier a tout les élèments qui sont importants pour chaque mission. Par exemple, une mission demande de trouver un fusible et de le replacer, le script va vérifier si le joueur a bien replacer le fusible dans le boitier. Et ceci pour chaque missions j'ai donc interagis avec les éléments de missions qu'Inès avait mis en place pour pouvoir récupérer leurs états.
+    * J'ai mis en place le système qui dit aux joueurs quelles **missions** ils doivent réaliser à chaque étape du jeu. Ce script est relié à tous les éléments qui sont importants pour chaque mission. Par exemple, une mission demande de trouver un fusible et de le replacer, le script va vérifier si le joueur a bien replacé le fusible dans le boîtier. Et ceci pour chaque mission, j'ai donc interagi avec les éléments de missions qu'Inès avait mis en place pour pouvoir récupérer leurs états.
     * Je me suis occupé de ranger tous les **dossiers** et les **fichiers** du projet pour que tout soit bien organisé, et j'ai aussi organisé les objets directement dans les différentes scènes du jeu.
     * J'ai travaillé pour que le jeu ne fasse pas d'**erreurs** et pour que le joueur ne puisse pas faire des choses qui ne sont pas permises au mauvais moment (par exemple, cliquer sur le casque au premier jour avant d'avoir activé ses missions).
 
