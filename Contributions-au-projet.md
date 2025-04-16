@@ -1,5 +1,4 @@
 ## Contributions
-<h3 id="Inès">Inès</h3>
 <h3 id="clementine">Clémentine</h3>
 
 <details>
