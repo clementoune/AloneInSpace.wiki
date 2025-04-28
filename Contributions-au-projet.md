@@ -5,9 +5,10 @@
   En savoir plus sur les contributions de Clémentine
 
   * ** Contributions au Projet :**
-Prévu : 
-* Création d'un HUD diégétique qui suit la main du joueur
-* Permettre au joueur de faire des sorties extra-véhiculaires dans l'espace
+*Nettoyage des scripts C# : retrait des fonctions et variables inutilisées, ajout de commentaires.
+*Modification du type d'interactable des boutons : ils étaient jusqu'à présent 'grabbable', et le joueur pouvait donc les saisir et les déplacer. Ils ont été modifié pour devenir des simpleInteractble.
+*Ajustement des audios.
+*Réalisation d'une bande-annonce.
 
 
 ---
