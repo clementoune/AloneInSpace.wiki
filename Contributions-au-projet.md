@@ -19,8 +19,9 @@ Prévu :
   * **🧠 Apprentissages :**  
   Ce projet m’a permis de me familiariser avec Unity, un environnement que je ne connaissais pas avant. J’ai appris à utiliser le moteur physique de Unity, à manipuler des objets dans un environnement 3D, et à travailler avec les interactions en réalité virtuelle grâce au XR Interaction Toolkit. J’ai également approfondi mes connaissances en programmation orientée objet avec C#, notamment en structurant des scripts plus complexes et interactifs pour le gameplay.
 
-  * **🚀 Contributions au Projet : (en cours de développement)**  
-Pour le **jour 3** du jeu, j’ai développé une mission où le joueur doit défendre le vaisseau contre des astéroïdes.  
-  J’ai mis en place un système de génération (spawn) aléatoire d’astéroïdes qui apparaissent à différents moments et dans différentes positions devant le vaisseau.  
-  Je vais ensuite créé un pistolet fonctionnel que le joueur peut attraper et utiliser pour tirer sur les astéroïdes afin de les détruire.  
-  Le système prend en compte les collisions, la trajectoire des projectiles et la disparition des astéroïdes touchés, tout en ajoutant une dimension dynamique et immersive au gameplay.
+  * **🚀 Contributions au Projet :**  
+ Nettoyage du dossier `Build` pour supprimer les fichiers inutiles.
+Suppression de boutons inutiles ainsi que de leurs scripts associés.
+Ajout d'un décor pour enrichir visuellement la scène de décollage.
+Mise en surbrillance des objets à trouver pour améliorer la recherche et ainsi l’accessibilité.
+Mise en place d'un filet de sécurité : les objets "draggables" qui traversent le vaisseau sont automatiquement téléportés à leur position d'origine.
