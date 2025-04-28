@@ -9,4 +9,5 @@ Bonne lecture et bon voyage dans l'espace !
 
 ---
 [L'équipe](https://github.com/clementoune/AloneInSpace/wiki/L'equipe-AloneInSpace)  
-[Contribution](https://github.com/clementoune/AloneInSpace/wiki/Contributions-au-projet)
+[Contribution](https://github.com/clementoune/AloneInSpace/wiki/Contributions-au-projet)  
+[Autocritique](https://github.com/clementoune/AloneInSpace/wiki/Autocritique)
